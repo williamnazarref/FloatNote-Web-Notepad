@@ -1,17 +1,36 @@
-FLOATNOTE — READY-TO-PUBLISH WEB EDITION
+FLOATNOTE WEB HOST UPDATE — v1.3
 
-Access code: jobs2026 (case-insensitive; the input formats it as JOBS-2026).
+Target GitHub repository: williamnazarref/FloatNote-Web-Notepad (main branch)
+Entry URL: https://williamnazarref.github.io/FloatNote-Web-Notepad/
+Private cloud application: https://floatnote-sync-suzuap.willi-fern-2508.chatgpt.site/
 
-PUBLISH
-1. Extract the ZIP into a new directory.
-2. Upload all files in that directory to the root or a subdirectory of any HTTPS static web host. The homepage must be index.html.
-3. Open your site's URL, enter jobs2026, and select Continue.
-4. On a compatible browser, install FloatNote as a PWA from the browser's install menu. Open the app online at least once before using the cached copy offline.
+GitHub Pages is a static web host. The original site saved notes separately on
+each device. The replacement entry page opens one authenticated cloud
+workspace on all devices, retaining the original access-code screen inside
+that workspace. The browser address changes when the cloud app opens.
 
-The original FloatNote editor, login screen, notes, settings, backup, reminders, and floating window options are unchanged. Local data is saved to the browser profile and site origin. Export existing personal notes from the earlier HTML copy and import the backup after publication, or connect your own optional Supabase account. The included SQL is the original optional cloud-sync schema. Never upload a backup containing your actual notes or credentials.
+IMPORTANT: Before updating GitHub, export a note backup from the old app or
+use the new Recover notes from the old app option on the same browser/profile.
+The recovery page exports both notes and portable preferences without uploading
+anything or deleting data. Import the backup into the new app once. If you used
+a separately configured Supabase account, export its notes from a connected
+legacy session before retiring the old page. Repeat only for distinct old
+workspaces; imports are copies and are not safe to repeat without duplicates.
 
-SECURITY — BROWSER-ONLY ACCESS GATE
-This ready-to-publish static package has the requested access code built into its browser code; it works immediately without a backend. It is not secure authentication and anyone with access to the page source can bypass it. The code does not encrypt or protect local browser data. Use only as a convenience gate, not protection for confidential content.
-The separate server-authenticated FloatNote-Web-Publish.zip is unchanged. Use that separate package with your configured Supabase project and real credentials if you need server-enforced authentication; do not replace a secure deployment with this static version. The static package does not automatically configure Supabase or change its passwords. No website has been published by the creator of this ZIP.
+To publish manually:
+1. Sign in to the existing repository and verify Settings > Pages shows the
+   publishing source (the current app is in main at the repository root).
+2. Back up the current index.html and floatnote-sw.js via Git history.
+3. Replace ONLY the root index.html and floatnote-sw.js with these two files.
+   Keep the existing icons and other files. Do not upload any note backup.
+4. Commit the update to the configured GitHub Pages publishing branch/folder.
+   Wait for the Pages deployment to succeed, then open the entry URL.
+5. Select Open FloatNote and sign in to the same ChatGPT account on each device.
+   Enter the original access code. Use the synced app's Backup & restore menu
+   to import a recovery JSON file if necessary.
+6. Install the cloud app on each device for supported offline/PWA use.
 
-Browser features such as Document Picture-in-Picture, PWA installation, and reminders depend on browser support and permissions. Offline editing and reopening rely on browser storage and cache availability. A static host cannot provide arbitrary system-wide mobile overlays.
+No access-code secret, database or personal notes are present in these files.
+The public GitHub link grants no access to the private cloud workspace.
+Existing local database records are retained; the replacement service worker
+only retires old app-shell caches and does not remove browser data.
