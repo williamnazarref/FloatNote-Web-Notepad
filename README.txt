@@ -1,4 +1,4 @@
-FLOATNOTE WEB HOST UPDATE — v1.4
+FLOATNOTE WEB HOST UPDATE — v1.5
 
 Target GitHub repository: williamnazarref/FloatNote-Web-Notepad (main branch)
 Entry URL: https://williamnazarref.github.io/FloatNote-Web-Notepad/
@@ -8,7 +8,8 @@ GitHub Pages is a static web host. The original site saved notes separately on
 each device. The replacement entry page opens one authenticated cloud
 workspace on all devices, retaining the original access-code screen inside
 that workspace. The browser address changes when the cloud app opens.
-FloatNote 1.4 adds drag-to-reorder tabs in its main and floating editors,
+FloatNote 1.5 adds a cloud-synced Bold editor text option in the main and
+floating editors, as well as Settings. Drag-to-reorder tabs remain available,
 with cloud-synced tab ordering and mouse/touch support. Existing notes and
 settings are preserved. Window positions and the set of open tabs remain
 local to each device.
